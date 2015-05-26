@@ -1,3 +1,6 @@
+#### Heatmap
+- https://support.bioconductor.org/p/41629/
+
 #### Continuous
 - https://github.com/mylesmharrison/TO_trafficsignals_heatmap
 
