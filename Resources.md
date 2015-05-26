@@ -1,0 +1,2 @@
+- Continuous: https://github.com/mylesmharrison/TO_trafficsignals_heatmap
+- Discrete: https://gist.github.com/dsparks/4031654
