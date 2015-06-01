@@ -10,3 +10,6 @@
 - http://shiny.rstudio.com/tutorial/lesson5/
 - http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2865395/
 - http://www.mikerobe007.ca/2015/04/2012-alberta-election-results-poll-by.html
+
+#### Existing Tools
+- https://github.com/petewarden/openheatmap/wiki
