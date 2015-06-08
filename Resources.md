@@ -4,6 +4,7 @@
 #### Continuous
 - https://github.com/mylesmharrison/TO_trafficsignals_heatmap
 - https://developers.google.com/maps/documentation/javascript/examples/layer-heatmap
+- http://stackoverflow.com/questions/18285415/density2d-plot-using-another-variable-for-the-fill-similar-to-geom-tile
 
 #### Discrete
 - https://gist.github.com/dsparks/4031654
