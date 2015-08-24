@@ -1,3 +1,12 @@
+#### Packages to Install
+<pre><code>
+install.packages(c("shiny", "shinyBS", "d3heatmap", "gplots", "ggdendro", "jpeg", "png", "tiff", "ggplot2", "grid", "ggtern", "MASS", "reshape2", "leaflet", "RColorBrewer", "raster", "xlsx", "devtools"))
+library(devtools)
+install_github('sbabicki/jscolourR')
+install_github('ramnathv/htmlwidgets')
+install_github('timelyportfolio/htmlwidgets_spin')
+</code></pre>
+
 #### Microarray
 - https://support.bioconductor.org/p/41629/
 
